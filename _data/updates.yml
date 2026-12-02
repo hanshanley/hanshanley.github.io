@@ -1,5 +1,10 @@
 # Add a new item at the top. `kind` is one of: paper, award, note, talk.
 # The front page shows the first `site.updates_shown` entries.
+- date: "Dec 2026"
+  datetime: "2026-12"
+  kind: Paper
+  text: 'New preprint: <a href="https://arxiv.org/abs/2612.00474">Setting the Tone: An observational study of style cues in human--AI co-writing</a>. We study how users and Microsoft Copilot shape writing style across 355,844 conversations.'
+
 - date: "Oct 2025"
   datetime: "2025-10"
   kind: Award
