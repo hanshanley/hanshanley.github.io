@@ -10,7 +10,7 @@ paperurl: 'https://arxiv.org/abs/2612.00474'
 pdfurl: 'https://www.hanshanley.com/files/setting-the-tone.pdf'
 papersummary: 'https://humanistreview.ai/field-notes/when-ai-helps-us-choose-our-words/'
 topics: nlp
-featured: true
+featured: false
 excerpt: 'Across 355,844 privacy-redacted Microsoft Copilot conversations, we study how users and AI assistants shape writing style. Copilot suggests style directions 4.2 times as frequently as users explicitly request them; bounded suggestions are associated with more subsequent style engagement than open-ended ones.'
 citation: 'Hsueh, Connie, Hans W. A. Hanley, Samuel F. Way, Rebecca Janßen, Chuck Kwong, Wendy Wang, and Seth Spielman. "Setting the Tone: An observational study of style cues in human--AI co-writing." arXiv preprint arXiv:2612.00474 (2026).'
 ---
